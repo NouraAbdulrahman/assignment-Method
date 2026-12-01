@@ -29,7 +29,6 @@ public class Exercies_Methods {
 
     public static void check() {
         System.out.println("enter the number to check ");
-        Scanner input = new Scanner(System.in);
         int number4 = input.nextInt();
         if (number4 > 0) {
             System.out.println("Positive");
